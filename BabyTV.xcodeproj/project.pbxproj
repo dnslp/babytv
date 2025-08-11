@@ -1,0 +1,557 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		BEF51EB82E4A6D600058716C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BEF51E9F2E4A6D5E0058716C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BEF51EA62E4A6D5E0058716C;
+			remoteInfo = BabyTV;
+		};
+		BEF51EC22E4A6D600058716C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BEF51E9F2E4A6D5E0058716C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BEF51EA62E4A6D5E0058716C;
+			remoteInfo = BabyTV;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BEF51EA72E4A6D5E0058716C /* BabyTV.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BabyTV.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BEF51EB72E4A6D600058716C /* BabyTVTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BabyTVTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BEF51EC12E4A6D600058716C /* BabyTVUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BabyTVUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		BEF51EA92E4A6D5E0058716C /* BabyTV */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BabyTV;
+			sourceTree = "<group>";
+		};
+		BEF51EBA2E4A6D600058716C /* BabyTVTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BabyTVTests;
+			sourceTree = "<group>";
+		};
+		BEF51EC42E4A6D600058716C /* BabyTVUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BabyTVUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BEF51EA42E4A6D5E0058716C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BEF51EB42E4A6D600058716C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BEF51EBE2E4A6D600058716C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BEF51E9E2E4A6D5E0058716C = {
+			isa = PBXGroup;
+			children = (
+				BEF51EA92E4A6D5E0058716C /* BabyTV */,
+				BEF51EBA2E4A6D600058716C /* BabyTVTests */,
+				BEF51EC42E4A6D600058716C /* BabyTVUITests */,
+				BEF51EA82E4A6D5E0058716C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BEF51EA82E4A6D5E0058716C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BEF51EA72E4A6D5E0058716C /* BabyTV.app */,
+				BEF51EB72E4A6D600058716C /* BabyTVTests.xctest */,
+				BEF51EC12E4A6D600058716C /* BabyTVUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BEF51EA62E4A6D5E0058716C /* BabyTV */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BEF51ECB2E4A6D600058716C /* Build configuration list for PBXNativeTarget "BabyTV" */;
+			buildPhases = (
+				BEF51EA32E4A6D5E0058716C /* Sources */,
+				BEF51EA42E4A6D5E0058716C /* Frameworks */,
+				BEF51EA52E4A6D5E0058716C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				BEF51EA92E4A6D5E0058716C /* BabyTV */,
+			);
+			name = BabyTV;
+			packageProductDependencies = (
+			);
+			productName = BabyTV;
+			productReference = BEF51EA72E4A6D5E0058716C /* BabyTV.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BEF51EB62E4A6D600058716C /* BabyTVTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BEF51ECE2E4A6D600058716C /* Build configuration list for PBXNativeTarget "BabyTVTests" */;
+			buildPhases = (
+				BEF51EB32E4A6D600058716C /* Sources */,
+				BEF51EB42E4A6D600058716C /* Frameworks */,
+				BEF51EB52E4A6D600058716C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BEF51EB92E4A6D600058716C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				BEF51EBA2E4A6D600058716C /* BabyTVTests */,
+			);
+			name = BabyTVTests;
+			packageProductDependencies = (
+			);
+			productName = BabyTVTests;
+			productReference = BEF51EB72E4A6D600058716C /* BabyTVTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BEF51EC02E4A6D600058716C /* BabyTVUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BEF51ED12E4A6D600058716C /* Build configuration list for PBXNativeTarget "BabyTVUITests" */;
+			buildPhases = (
+				BEF51EBD2E4A6D600058716C /* Sources */,
+				BEF51EBE2E4A6D600058716C /* Frameworks */,
+				BEF51EBF2E4A6D600058716C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BEF51EC32E4A6D600058716C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				BEF51EC42E4A6D600058716C /* BabyTVUITests */,
+			);
+			name = BabyTVUITests;
+			packageProductDependencies = (
+			);
+			productName = BabyTVUITests;
+			productReference = BEF51EC12E4A6D600058716C /* BabyTVUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BEF51E9F2E4A6D5E0058716C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					BEF51EA62E4A6D5E0058716C = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					BEF51EB62E4A6D600058716C = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = BEF51EA62E4A6D5E0058716C;
+					};
+					BEF51EC02E4A6D600058716C = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = BEF51EA62E4A6D5E0058716C;
+					};
+				};
+			};
+			buildConfigurationList = BEF51EA22E4A6D5E0058716C /* Build configuration list for PBXProject "BabyTV" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BEF51E9E2E4A6D5E0058716C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BEF51EA82E4A6D5E0058716C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BEF51EA62E4A6D5E0058716C /* BabyTV */,
+				BEF51EB62E4A6D600058716C /* BabyTVTests */,
+				BEF51EC02E4A6D600058716C /* BabyTVUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BEF51EA52E4A6D5E0058716C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BEF51EB52E4A6D600058716C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BEF51EBF2E4A6D600058716C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BEF51EA32E4A6D5E0058716C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BEF51EB32E4A6D600058716C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BEF51EBD2E4A6D600058716C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BEF51EB92E4A6D600058716C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BEF51EA62E4A6D5E0058716C /* BabyTV */;
+			targetProxy = BEF51EB82E4A6D600058716C /* PBXContainerItemProxy */;
+		};
+		BEF51EC32E4A6D600058716C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BEF51EA62E4A6D5E0058716C /* BabyTV */;
+			targetProxy = BEF51EC22E4A6D600058716C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BEF51EC92E4A6D600058716C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = appletvos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TVOS_DEPLOYMENT_TARGET = 18.2;
+			};
+			name = Debug;
+		};
+		BEF51ECA2E4A6D600058716C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = appletvos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				TVOS_DEPLOYMENT_TARGET = 18.2;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BEF51ECC2E4A6D600058716C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BabyTV/Preview Content\"";
+				DEVELOPMENT_TEAM = PFGM5X4HD6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = DNSLP.BabyTV;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Debug;
+		};
+		BEF51ECD2E4A6D600058716C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BabyTV/Preview Content\"";
+				DEVELOPMENT_TEAM = PFGM5X4HD6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = DNSLP.BabyTV;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Release;
+		};
+		BEF51ECF2E4A6D600058716C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PFGM5X4HD6;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = DNSLP.BabyTVTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BabyTV.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BabyTV";
+				TVOS_DEPLOYMENT_TARGET = 18.2;
+			};
+			name = Debug;
+		};
+		BEF51ED02E4A6D600058716C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PFGM5X4HD6;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = DNSLP.BabyTVTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BabyTV.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BabyTV";
+				TVOS_DEPLOYMENT_TARGET = 18.2;
+			};
+			name = Release;
+		};
+		BEF51ED22E4A6D600058716C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PFGM5X4HD6;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = DNSLP.BabyTVUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_TARGET_NAME = BabyTV;
+			};
+			name = Debug;
+		};
+		BEF51ED32E4A6D600058716C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PFGM5X4HD6;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = DNSLP.BabyTVUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_TARGET_NAME = BabyTV;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BEF51EA22E4A6D5E0058716C /* Build configuration list for PBXProject "BabyTV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BEF51EC92E4A6D600058716C /* Debug */,
+				BEF51ECA2E4A6D600058716C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BEF51ECB2E4A6D600058716C /* Build configuration list for PBXNativeTarget "BabyTV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BEF51ECC2E4A6D600058716C /* Debug */,
+				BEF51ECD2E4A6D600058716C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BEF51ECE2E4A6D600058716C /* Build configuration list for PBXNativeTarget "BabyTVTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BEF51ECF2E4A6D600058716C /* Debug */,
+				BEF51ED02E4A6D600058716C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BEF51ED12E4A6D600058716C /* Build configuration list for PBXNativeTarget "BabyTVUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BEF51ED22E4A6D600058716C /* Debug */,
+				BEF51ED32E4A6D600058716C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BEF51E9F2E4A6D5E0058716C /* Project object */;
+}
